@@ -1,0 +1,9 @@
+<ContentPage x:Class="MauiApp5.view.PlayPage"
+             Title="PlayPage">
+    <VerticalStackLayout>
+        <Label 
+            Text="Welcome to .NET MAUI!"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+    </VerticalStackLayout>
+</ContentPage>
